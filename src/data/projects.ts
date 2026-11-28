@@ -78,13 +78,13 @@ export const projects: Project[] = [
     stack: ['react', 'typescript', 'reactquery', 'axios', 'reactrouter', 'framer', 'sass', 'vite', 'netlify'],
     liveUrl: 'https://sipspot.netlify.app/',
     repoUrl: 'https://github.com/nikolamihailov/React-Projects/tree/main/sipspot',
-    year: 2026,
+    year: 2025,
   },
   {
     slug: 'autohub',
     title: 'AutoHub',
     images: [
-      autohub('01-hero'),
+      autohub('01-overview'),
       autohub('02-offers'),
       autohub('03-details'),
       autohub('04-latest-offers'),
