@@ -169,8 +169,8 @@
         "role": "Full-stack developer",
         "summary": "Full-stack car marketplace for browsing, selling and managing car offers, with user and admin roles.",
         "description": [
-          "AutoHub is a car marketplace with an Angular front end and a Node.js/Express REST API backed by MongoDB. Visitors can search and filter offers by brand, model or category, sort by price or date, and browse image galleries, with infinite scrolling throughout.",
-          "Registered users manage their profile and their own car offers, mark cars as sold, save favourites and view all offers from a dealership. Admins get a central panel to manage users, categories and every offer. Authentication uses JWT with bcrypt-hashed passwords, and the UI combines custom components with Angular Material, animations and toast notifications."
+          "AutoHub is a car marketplace with an Angular front end and a Node.js/Express REST API backed by MongoDB. I recently rebuilt it with a modern, clean design and moved it to Vercel, where the front end and the API run as one project. Visitors can search offers by brand or model, filter them with one-tap category chips, sort by price or date, and open a full-size photo viewer with thumbnails, with infinite scrolling throughout.",
+          "Registered users manage their profile and their own car offers, mark cars as sold, save favourites and view all offers from a dealership. Photos are dragged and dropped, resized and converted to WebP in the browser, then stored in Vercel Blob. Admins get a central panel to manage users, categories and every offer. Authentication uses JWT with bcrypt-hashed passwords, and the UI combines custom components with Angular Material, animations and toast notifications."
         ]
       },
       "kolplace": {
