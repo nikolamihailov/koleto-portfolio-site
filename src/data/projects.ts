@@ -84,7 +84,7 @@ export const projects: Project[] = [
     slug: 'autohub',
     title: 'AutoHub',
     images: [
-      autohub('01-overview'),
+      autohub('01-home-full'),
       autohub('02-offers'),
       autohub('03-details'),
       autohub('04-latest-offers'),
