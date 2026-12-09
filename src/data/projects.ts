@@ -17,7 +17,14 @@ export const projects: Project[] = [
   {
     slug: 'docdrop',
     title: 'DocDrop',
-    images: [docdrop('01-start'), docdrop('02-document-chat'), docdrop('03-video-chat'), docdrop('04-bulgarian')],
+    images: [
+      docdrop('01-start'),
+      docdrop('02-document-chat'),
+      docdrop('03-video-chat'),
+      docdrop('04-bulgarian'),
+      docdrop('05-menu'),
+      docdrop('06-history'),
+    ],
     stack: ['react', 'typescript', 'tailwind', 'vite', 'node', 'express', 'postgresql', 'vercel'],
     liveUrl: 'https://docdrop-ashy.vercel.app/',
     repoUrl: 'https://github.com/nikolamihailov/DocDrop',
