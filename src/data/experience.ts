@@ -9,6 +9,7 @@ export const experience: ExperienceEntry[] = [
     id: 'wiser',
     company: 'Wiser Technology',
     logo: '/images/companies/wiser-technology.webp',
+    companyUrl: 'https://wisertech.com/',
     roles: [
       {
         id: 'regular',
@@ -36,6 +37,7 @@ export const experience: ExperienceEntry[] = [
     id: 'timag',
     company: 'Timag',
     logo: '/images/companies/timag.webp',
+    companyUrl: 'https://timag.eu/',
     logoFit: 'contain',
     roles: [
       {

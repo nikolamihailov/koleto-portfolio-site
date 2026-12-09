@@ -94,6 +94,7 @@
     "promotion": "Promotion",
     "present": "Present",
     "logoAlt": "{company} logo",
+    "visitCompany": "Visit the {company} website (opens in a new tab)",
     "employment": {
       "fullTime": "Full-time",
       "partTime": "Part-time",

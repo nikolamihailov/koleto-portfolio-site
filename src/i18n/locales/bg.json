@@ -94,6 +94,7 @@
     "promotion": "Повишение",
     "present": "досега",
     "logoAlt": "Лого на {company}",
+    "visitCompany": "Към сайта на {company} (отваря се в нов раздел)",
     "employment": {
       "fullTime": "Пълен работен ден",
       "partTime": "Непълен работен ден",

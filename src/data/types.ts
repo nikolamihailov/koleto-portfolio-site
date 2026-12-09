@@ -144,7 +144,8 @@ export interface ExperienceEntry {
   logo?: string;
   /** `cover` (default) fills the circle; `contain` fits wide logos on a white background. */
   logoFit?: 'cover' | 'contain';
-  url?: string;
+  /** Company website. When set, the timeline logo and the company name link to it (new tab). */
+  companyUrl?: string;
   roles: Role[];
 }
 

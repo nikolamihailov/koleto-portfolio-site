@@ -11,26 +11,44 @@ const EASE = [0.22, 1, 0.36, 1] as const;
 
 function CompanyLogo({ entry }: { entry: LocalizedExperienceEntry }) {
   const { t } = useI18n();
-  if (entry.logo)
-    return (
-      <img
-        src={entry.logo}
-        alt={t('experience.logoAlt', { company: entry.company })}
-        className={`timeline__logo-img timeline__logo-img--${entry.logoFit ?? 'cover'}`}
-        loading="lazy"
-      />
-    );
-  const initials = entry.company
-    .split(/\s+/)
-    .map((w) => w[0])
-    .slice(0, 2)
-    .join('');
-  return <span className="timeline__logo-initials">{initials}</span>;
+  const { company, companyUrl, logo, logoFit } = entry;
+
+  const mark = logo ? (
+    <img
+      src={logo}
+      // Inside a link the link's label already names the company
+      alt={companyUrl ? '' : t('experience.logoAlt', { company })}
+      className={`timeline__logo-img timeline__logo-img--${logoFit ?? 'cover'}`}
+      loading="lazy"
+    />
+  ) : (
+    <span className="timeline__logo-initials">
+      {company
+        .split(/\s+/)
+        .map((w) => w[0])
+        .slice(0, 2)
+        .join('')}
+    </span>
+  );
+
+  if (!companyUrl) return mark;
+  return (
+    <a
+      href={companyUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="timeline__logo-link"
+      aria-label={t('experience.visitCompany', { company })}
+      title={new URL(companyUrl).hostname}
+    >
+      {mark}
+    </a>
+  );
 }
 
 function CompanyCard({ entry, side }: { entry: LocalizedExperienceEntry; side: 'left' | 'right' }) {
   const { t, lang } = useI18n();
-  const { company, url, location, roles } = entry;
+  const { company, companyUrl, location, roles } = entry;
   const first = roles[roles.length - 1];
   const last = roles[0];
   const multi = roles.length > 1;
@@ -47,8 +65,8 @@ function CompanyCard({ entry, side }: { entry: LocalizedExperienceEntry; side: '
       <header className="xp-card__header">
         <div>
           <h3 className="xp-card__company">
-            {url ? (
-              <a href={url} target="_blank" rel="noopener noreferrer">
+            {companyUrl ? (
+              <a href={companyUrl} target="_blank" rel="noopener noreferrer">
                 {company}
               </a>
             ) : (
