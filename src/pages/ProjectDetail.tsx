@@ -1,12 +1,12 @@
 import { useEffect } from 'react';
 import { FiArrowLeft, FiArrowRight, FiArrowUpRight, FiGithub } from 'react-icons/fi';
 import { Link, useParams } from 'react-router-dom';
-import Gallery from '../components/Gallery';
-import { Reveal } from '../components/Reveal';
-import TechChip from '../components/TechChip';
-import { useI18n } from '../i18n/LanguageContext';
+import Gallery from '../components/content/Gallery';
+import { Reveal } from '../components/ui/Reveal';
+import TechChip from '../components/ui/TechChip';
+import { useI18n } from '../context/I18nContext';
 import NotFound from './NotFound';
-import PageTransition from './PageTransition';
+import PageTransition from '../components/layout/PageTransition';
 
 export default function ProjectDetail() {
   const { slug = '' } = useParams();

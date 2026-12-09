@@ -2,12 +2,12 @@ import { AnimatePresence, m, type Variants } from 'framer-motion';
 import { useEffect, useState } from 'react';
 import { FiArrowUpRight, FiMenu, FiX } from 'react-icons/fi';
 import { Link, useLocation } from 'react-router-dom';
-import { useActiveSection } from '../hooks/useActiveSection';
-import { useI18n } from '../i18n/LanguageContext';
+import { useActiveSection } from '../../hooks/useActiveSection';
+import { useI18n } from '../../context/I18nContext';
 import LanguageSwitcher from './LanguageSwitcher';
 import Logo from './Logo';
 import ThemeToggle from './ThemeToggle';
-import { jsAnimated } from '../utils/motion';
+import { jsAnimated } from '../../utils/motion';
 
 // Section ids double as their translation keys (nav.about, nav.projects, …)
 const IDS = ['about', 'projects', 'skills', 'experience'] as const;

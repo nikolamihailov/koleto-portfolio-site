@@ -1,8 +1,8 @@
 import { AnimatePresence, m } from 'framer-motion';
 import { FiMoon, FiSun } from 'react-icons/fi';
-import { useTheme } from '../context/ThemeContext';
-import { useI18n } from '../i18n/LanguageContext';
-import { jsAnimated } from '../utils/motion';
+import { useTheme } from '../../context/ThemeContext';
+import { useI18n } from '../../context/I18nContext';
+import { jsAnimated } from '../../utils/motion';
 
 export default function ThemeToggle() {
   const { theme, toggleTheme } = useTheme();

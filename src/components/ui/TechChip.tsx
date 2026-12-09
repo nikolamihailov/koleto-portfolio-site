@@ -1,5 +1,5 @@
-import { tech } from '../data/tech';
-import type { TechId } from '../data/types';
+import { tech } from '../../data/tech';
+import type { TechId } from '../../data/types';
 
 export default function TechChip({ id, size = 'md' }: { id: TechId; size?: 'sm' | 'md' }) {
   const { name, icon: Icon } = tech[id];

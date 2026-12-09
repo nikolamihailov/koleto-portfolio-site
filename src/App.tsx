@@ -1,10 +1,10 @@
 import { AnimatePresence, LazyMotion, MotionConfig } from 'framer-motion';
 import { Suspense, useEffect, useState, type ReactNode } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
-import Footer from './components/Footer';
-import Navbar from './components/Navbar';
-import ParticlesBackground from './components/ParticlesBackground';
-import { useI18n } from './i18n/LanguageContext';
+import Footer from './components/layout/Footer';
+import Navbar from './components/layout/Navbar';
+import ParticlesBackground from './components/scene/ParticlesBackground';
+import { useI18n } from './context/I18nContext';
 import Home from './pages/Home';
 import { NotFound, ProjectDetail } from './pages/lazyPages';
 

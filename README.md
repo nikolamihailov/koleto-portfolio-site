@@ -63,23 +63,33 @@ Requires Node.js 18+.
 ## Project structure
 
 ```
-src/
-├── data/        content + types (the "backend")
-├── components/  Navbar, LanguageSwitcher, ParticlesBackground, HeroScene, ProjectCard, ExperienceTimeline, Gallery…
-├── sections/    Hero, About, Projects, Skills, Experience
-├── pages/       Home, ProjectDetail, NotFound
-├── context/     ThemeContext
-├── i18n/        LanguageContext, t() helpers, locales/en.json + bg.json
-├── hooks/       useActiveSection, useCssVar
-└── styles/      7-1 architecture
-    ├── abstracts/   variables, breakpoints, functions, mixins
-    ├── base/        reset, typography, globals
-    ├── components/  buttons, cards, chips, loader, gallery, timeline…
-    ├── layout/      navbar, sections, grids, footer
-    ├── pages/       hero, about, project page
-    ├── themes/      _dark.scss, _light.scss
-    ├── vendors/     third-party overrides
-    └── main.scss
+├── images-src/      original screenshots; `npm run images` builds the responsive set
+├── public/          static files served as-is: optimized images, fonts, CV, favicon, Netlify _headers/_redirects
+├── scripts/         optimize-images.mjs (the image pipeline)
+└── src/
+    ├── main.tsx         entry: router + providers
+    ├── App.tsx          intro loader, routes, page transitions
+    ├── pages/           routes: Home, ProjectDetail, NotFound (+ lazyPages for code splitting)
+    ├── sections/        the Home page's sections: Hero, About, Projects, Skills, Experience
+    ├── components/
+    │   ├── layout/      Navbar, Footer, PageTransition, Logo, LanguageSwitcher, ThemeToggle
+    │   ├── ui/          SectionHeader, TechChip, Reveal
+    │   ├── content/     ProjectCard, Gallery, ExperienceTimeline
+    │   └── scene/       HeroScene (three.js, lazy-loaded), ParticlesBackground (canvas)
+    ├── context/         ThemeContext, I18nContext
+    ├── i18n/            messages + t(), content merging, rich-text tags, locales/en.json + bg.json
+    ├── data/            structural content + shared types (the "backend")
+    ├── hooks/           useActiveSection, useCssVar, useMediaQuery
+    ├── utils/           date, images, motion helpers
+    └── styles/          7-1 architecture
+        ├── abstracts/   variables, breakpoints, functions, mixins
+        ├── base/        reset, typography, globals
+        ├── components/  button, card, chip, toggle, lang-switch, gallery, timeline
+        ├── layout/      navbar, section, grid, footer
+        ├── pages/       hero, about, project page
+        ├── themes/      dark, light
+        ├── vendors/     third-party overrides
+        └── main.scss
 ```
 
 ## Editing content

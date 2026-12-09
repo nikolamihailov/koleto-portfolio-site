@@ -1,11 +1,11 @@
 import type { CSSProperties } from 'react';
 import { m } from 'framer-motion';
-import { RevealGroup, useRevealItem } from '../components/Reveal';
-import SectionHeader from '../components/SectionHeader';
+import { RevealGroup, useRevealItem } from '../components/ui/Reveal';
+import SectionHeader from '../components/ui/SectionHeader';
 import { skills } from '../data/skills';
 import { tech } from '../data/tech';
 import type { TechId } from '../data/types';
-import { useI18n } from '../i18n/LanguageContext';
+import { useI18n } from '../context/I18nContext';
 import { jsAnimated } from '../utils/motion';
 
 export default function Skills() {

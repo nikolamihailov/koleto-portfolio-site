@@ -1,6 +1,6 @@
 import { m } from 'framer-motion';
 import type { ReactNode } from 'react';
-import { jsAnimated } from '../utils/motion';
+import { jsAnimated } from '../../utils/motion';
 
 export default function PageTransition({ children, className }: { children: ReactNode; className?: string }) {
   return (

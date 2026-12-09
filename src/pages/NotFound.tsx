@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
-import { useI18n } from '../i18n/LanguageContext';
-import PageTransition from './PageTransition';
+import { useI18n } from '../context/I18nContext';
+import PageTransition from '../components/layout/PageTransition';
 
 export default function NotFound() {
   const { t } = useI18n();

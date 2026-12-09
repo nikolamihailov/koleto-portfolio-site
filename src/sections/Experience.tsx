@@ -1,6 +1,6 @@
-import ExperienceTimeline from '../components/ExperienceTimeline';
-import SectionHeader from '../components/SectionHeader';
-import { useI18n } from '../i18n/LanguageContext';
+import ExperienceTimeline from '../components/content/ExperienceTimeline';
+import SectionHeader from '../components/ui/SectionHeader';
+import { useI18n } from '../context/I18nContext';
 
 export default function Experience() {
   const { t, content } = useI18n();

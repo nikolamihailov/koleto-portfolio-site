@@ -1,7 +1,7 @@
-import ProjectCard from '../components/ProjectCard';
-import { RevealGroup } from '../components/Reveal';
-import SectionHeader from '../components/SectionHeader';
-import { useI18n } from '../i18n/LanguageContext';
+import ProjectCard from '../components/content/ProjectCard';
+import { RevealGroup } from '../components/ui/Reveal';
+import SectionHeader from '../components/ui/SectionHeader';
+import { useI18n } from '../context/I18nContext';
 
 export default function Projects() {
   const { t, content } = useI18n();

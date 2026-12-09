@@ -1,7 +1,7 @@
 import { FiArrowUpRight } from 'react-icons/fi';
-import { useI18n } from '../i18n/LanguageContext';
-import { rich } from '../i18n/rich';
-import { Reveal } from './Reveal';
+import { useI18n } from '../../context/I18nContext';
+import { rich } from '../../i18n/rich';
+import { Reveal } from '../ui/Reveal';
 
 export default function Footer() {
   const { t, content } = useI18n();

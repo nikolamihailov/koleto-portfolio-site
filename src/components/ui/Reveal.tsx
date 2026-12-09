@@ -1,7 +1,7 @@
 import { m, type Variants } from 'framer-motion';
 import { createContext, useContext, type ReactNode } from 'react';
-import { useMediaQuery } from '../hooks/useMediaQuery';
-import { jsAnimated } from '../utils/motion';
+import { useMediaQuery } from '../../hooks/useMediaQuery';
+import { jsAnimated } from '../../utils/motion';
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 

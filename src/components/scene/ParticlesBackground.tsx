@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { useCssVar } from '../hooks/useCssVar';
+import { useCssVar } from '../../hooks/useCssVar';
 
 interface Particle {
   x: number;

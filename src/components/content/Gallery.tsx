@@ -1,9 +1,9 @@
 import { AnimatePresence, m, type PanInfo } from 'framer-motion';
 import { useCallback, useEffect, useState } from 'react';
 import { FiChevronLeft, FiChevronRight } from 'react-icons/fi';
-import { useI18n } from '../i18n/LanguageContext';
-import { GALLERY_SIZES as STAGE_SIZES, imgSrc, imgSrcSet, preloadImage } from '../utils/images';
-import { jsAnimated } from '../utils/motion';
+import { useI18n } from '../../context/I18nContext';
+import { GALLERY_SIZES as STAGE_SIZES, imgSrc, imgSrcSet, preloadImage } from '../../utils/images';
+import { jsAnimated } from '../../utils/motion';
 
 const SWIPE = 60;
 

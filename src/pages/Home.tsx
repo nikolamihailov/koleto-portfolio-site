@@ -5,7 +5,7 @@ import Experience from '../sections/Experience';
 import Hero from '../sections/Hero';
 import Projects from '../sections/Projects';
 import Skills from '../sections/Skills';
-import PageTransition from './PageTransition';
+import PageTransition from '../components/layout/PageTransition';
 
 export default function Home() {
   const { hash, key } = useLocation();

@@ -103,20 +103,3 @@
     gap: 0.8rem;
   }
 }
-
-.skip-link {
-  position: fixed;
-  top: 0.75rem;
-  left: 0.75rem;
-  z-index: $z-loader;
-  padding: 0.6rem 1rem;
-  border-radius: $radius-sm;
-  background: var(--accent);
-  color: var(--accent-contrast);
-  transform: translateY(-200%);
-  transition: transform $duration-base $ease-out;
-
-  &:focus {
-    transform: translateY(0);
-  }
-}

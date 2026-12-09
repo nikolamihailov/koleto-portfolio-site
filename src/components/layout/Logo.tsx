@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { useI18n } from '../i18n/LanguageContext';
+import { useI18n } from '../../context/I18nContext';
 
 /** Circular initials mark. Swap the inner span for an <img> once a logo file exists. */
 export default function Logo() {

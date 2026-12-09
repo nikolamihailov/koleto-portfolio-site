@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useLayoutEffect, useMemo, useState, type ReactNode } from 'react';
 import { flushSync } from 'react-dom';
-import { getContent, type Content } from './content';
-import { DEFAULT_LANG, isLang, translate, type Lang, type MessageKey, type Vars } from './messages';
+import { getContent, type Content } from '../i18n/content';
+import { DEFAULT_LANG, isLang, translate, type Lang, type MessageKey, type Vars } from '../i18n/messages';
 
 interface I18nContextValue {
   lang: Lang;

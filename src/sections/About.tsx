@@ -1,9 +1,9 @@
 import { FiDownload, FiMapPin } from 'react-icons/fi';
-import { Reveal } from '../components/Reveal';
-import SectionHeader from '../components/SectionHeader';
+import { Reveal } from '../components/ui/Reveal';
+import SectionHeader from '../components/ui/SectionHeader';
 import { experience } from '../data/experience';
 import { projects } from '../data/projects';
-import { useI18n } from '../i18n/LanguageContext';
+import { useI18n } from '../context/I18nContext';
 import { imgSrc } from '../utils/images';
 
 // Sum the time actually spent at each company (first role start → latest role end).

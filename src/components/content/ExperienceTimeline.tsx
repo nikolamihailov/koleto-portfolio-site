@@ -1,11 +1,11 @@
 import { m, useMotionValueEvent, useScroll, useSpring } from 'framer-motion';
 import { useRef, useState } from 'react';
 import { FiFlag, FiMapPin } from 'react-icons/fi';
-import type { LocalizedExperienceEntry } from '../data/types';
-import { useI18n } from '../i18n/LanguageContext';
-import { formatDuration, formatMonth } from '../utils/date';
-import TechChip from './TechChip';
-import { jsAnimated } from '../utils/motion';
+import type { LocalizedExperienceEntry } from '../../data/types';
+import { useI18n } from '../../context/I18nContext';
+import { formatDuration, formatMonth } from '../../utils/date';
+import TechChip from '../ui/TechChip';
+import { jsAnimated } from '../../utils/motion';
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 

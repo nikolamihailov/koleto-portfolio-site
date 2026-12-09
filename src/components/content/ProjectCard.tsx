@@ -2,13 +2,13 @@ import { m, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import type { PointerEvent } from 'react';
 import { FiArrowUpRight, FiGithub } from 'react-icons/fi';
 import { Link } from 'react-router-dom';
-import type { LocalizedProject } from '../data/types';
-import { useI18n } from '../i18n/LanguageContext';
-import { loadProjectDetail } from '../pages/lazyPages';
-import { GALLERY_SIZES, imgSrc, imgSrcSet, preloadImage } from '../utils/images';
-import { useRevealItem } from './Reveal';
-import TechChip from './TechChip';
-import { jsAnimated } from '../utils/motion';
+import type { LocalizedProject } from '../../data/types';
+import { useI18n } from '../../context/I18nContext';
+import { loadProjectDetail } from '../../pages/lazyPages';
+import { GALLERY_SIZES, imgSrc, imgSrcSet, preloadImage } from '../../utils/images';
+import { useRevealItem } from '../ui/Reveal';
+import TechChip from '../ui/TechChip';
+import { jsAnimated } from '../../utils/motion';
 
 const SPRING = { stiffness: 220, damping: 22, mass: 0.6 };
 

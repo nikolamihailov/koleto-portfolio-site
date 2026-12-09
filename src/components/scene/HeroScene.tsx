@@ -1,8 +1,8 @@
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
-import { useTheme } from '../context/ThemeContext';
-import { useCssVar } from '../hooks/useCssVar';
+import { useTheme } from '../../context/ThemeContext';
+import { useCssVar } from '../../hooks/useCssVar';
 
 const RADIUS = 1.45;
 const MOUSE_RADIUS = 0.7;

@@ -2,8 +2,8 @@ import { m, type Variants } from 'framer-motion';
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { FiArrowDown, FiArrowRight } from 'react-icons/fi';
 import { Link } from 'react-router-dom';
-import { loadHeroScene } from '../components/loadHeroScene';
-import { useI18n } from '../i18n/LanguageContext';
+import { loadHeroScene } from '../components/scene/loadHeroScene';
+import { useI18n } from '../context/I18nContext';
 import { rich } from '../i18n/rich';
 import { jsAnimated } from '../utils/motion';
 

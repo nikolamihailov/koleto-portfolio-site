@@ -1,7 +1,7 @@
 import { m } from 'framer-motion';
 import { useId } from 'react';
-import { useI18n } from '../i18n/LanguageContext';
-import { LANGS, messages } from '../i18n/messages';
+import { useI18n } from '../../context/I18nContext';
+import { LANGS, messages } from '../../i18n/messages';
 
 /**
  * EN | BG segmented switch. Both options stay visible, so the current language and the
